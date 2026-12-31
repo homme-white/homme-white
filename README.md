@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @homme-white ,Chinese name is Wenhui
+- 👋 Hi, I’m @homme-white ,Chinese name is Wenhui Bao
 - I used to study in computerscience in Northeastern University china and currently am pursuing my study in DataScience of CityUHK as master
 - 👀 I’m interested in singing codeing running and gaming
 - 🌱 I’m currently learning opencv,svm;
-- 📫 How to reach me : add qq 821894893，email 15332306766@163.com
+- 📫 How to reach me : add qq 821894893，email：72640563@72640563@cityu-dg.edu.cn/15332306766@163.com
