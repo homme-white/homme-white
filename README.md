@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @homme-white ,Chinese name is Wenhui
--     I'm from Northeastern University china
+- I used to study in computerscience in Northeastern University china and currently am pursuing my study in DataScience of CityUHK as master
 - 👀 I’m interested in singing codeing running and gaming
 - 🌱 I’m currently learning opencv,svm;
-- 📫 How to reach me : add qq 821894893
+- 📫 How to reach me : add qq 821894893，email 15332306766@163.com
